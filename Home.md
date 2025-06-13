@@ -1,6 +1,6 @@
 Welcome to the bench-mark-web wiki!
 
-BenchMark is an app design to help people find a bench to sit on when out in public.
+BenchMark is an app designed to help people find a bench to sit on when out in public.
 
 It uses open street map with bench data from overpass.
 
